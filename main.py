@@ -4,7 +4,7 @@ import os
 
 LINE = (
     "Sorry, I rehearsed my update in the shower, "
-    "my shampoo bottles demanded an encore, and I lost track of time."
+    "the shampoo bottles demanded an encore, and walking out mid-ovation felt rude."
 )
 
 
