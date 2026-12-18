@@ -6,7 +6,7 @@ forgetting an important meeting.
 
 ## The line
 
-> I was rehearsing my update in the shower and my encore ran straight through the meeting.
+> Sorry, I rehearsed my update in the shower, my shampoo bottles demanded an encore, and I lost track of time.
 
 ## What it does
 
